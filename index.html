@@ -1,0 +1,75 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Asafe &amp; Prometida</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Playfair+Display&family=Montserrat&family=Great+Vibes&family=Dancing+Script&family=Parisienne&family=Alex+Brush&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100dvh;overflow-x:hidden;background:#0f1f42;color:#f7eedb;font:19px/1.5 'Cormorant Garamond',serif;text-align:center}
+h1{word-spacing:.35em;font:400 44px/1.25 'Great Vibes',cursive;color:#d4af62}h2,h3{color:#d4af62;font-weight:400}
+.mono{display:inline-block;border:1px solid #d4af62;border-radius:50%;width:84px;height:84px;line-height:82px;font-size:24px;color:#d4af62}
+.b{display:inline-block;margin:8px;padding:12px 24px;border:1px solid #d4af62;border-radius:30px;background:#d4af62;color:#0f1f42;font:inherit;text-decoration:none;cursor:pointer;transition:transform .2s}.b:hover{transform:scale(1.05)}
+#abre{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .8s,transform .8s}
+#env{position:relative;width:280px;height:180px;margin:90px 0 30px;perspective:900px;cursor:pointer}
+#env div{position:absolute;inset:0}
+.fundo{background:#d4af62;filter:brightness(.6)}
+.cartao{word-spacing:.3em;inset:10px!important;background:#fffaf0;color:#2b2b2b;z-index:2;display:flex;align-items:center;justify-content:center;transition:transform 1s 1s}
+.bolso{background:#d4af62;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);z-index:3}
+.aba{background:#d4af62;filter:brightness(1.12);height:60%;transform-origin:top;z-index:4;transition:transform .8s .3s,z-index 0s 1s;clip-path:polygon(0 0,100% 0,50% 100%)}
+.selo{inset:75px auto auto 112px!important;width:56px;height:56px;border-radius:50%;background:#8c2332;color:#f6dda0;z-index:5;line-height:56px;font-size:15px;transition:.5s}
+.open .selo{transform:scale(1.5) rotate(25deg);opacity:0}.open .aba{transform:rotateX(180deg);z-index:1}.open .cartao{transform:translateY(-55%) scale(1.08)}
+.sai{opacity:0;transform:scale(1.5)}
+#conv{padding:18px 18px 90px;perspective:1200px}
+.pg{display:none;min-height:calc(100dvh - 108px);border:1px solid #d4af62;border-radius:14px;padding:28px 18px;flex-direction:column;justify-content:center;align-items:center}
+.pg.on{display:flex;animation:undefined .8s}
+@keyframes vira{from{opacity:0;transform:rotateY(-80deg);transform-origin:left}}@keyframes desliza{from{opacity:0;transform:translateX(60px)}}@keyframes surge{from{opacity:0}}
+img{max-width:100%}.capa{border-radius:50% 50% 8px 8px;max-height:320px}.gal{display:grid;grid-template-columns:1fr 1fr;gap:6px}.gal img{width:100%;aspect-ratio:1;object-fit:cover}
+input,select,textarea{display:block;width:100%;margin:8px 0;padding:11px;font:16px system-ui;border-radius:8px;border:1px solid #d4af62}
+.nav{position:fixed;bottom:8px;left:0;right:0;z-index:9}.nav .b{margin:3px;padding:9px 18px}
+.pt{position:fixed;pointer-events:none;color:#d4af62;opacity:.55;animation:sobe linear infinite}@keyframes sobe{from{top:105%}to{top:-8%;transform:rotate(200deg)}}
+#deco{transition:transform .4s}[hidden]{display:none!important}
+#ola{font-size:24px;color:#d4af62;position:relative;z-index:6}.gal img{cursor:zoom-in}#zoom{position:fixed;inset:0;z-index:20;background:#000e;display:flex;align-items:center;justify-content:center;padding:12px;cursor:zoom-out}#zoom img{max-height:100%;object-fit:contain}
+
+
+
+#conv{position:relative;height:100vh;height:100dvh;padding:0;overflow:hidden;touch-action:pan-y}.pg{position:absolute;inset:0;min-height:0;overflow-y:auto;justify-content:safe center;padding-bottom:80px;background:#0f1f42 center/cover;animation:none!important}.pg.sob{display:flex;z-index:0}.pg.on{z-index:1}.pg.vira{display:flex;z-index:2}#dobra{position:absolute;inset:0;width:100%;height:100%;z-index:3;overflow:visible;pointer-events:none;filter:drop-shadow(-8px 4px 10px #0006)}.nav .b{opacity:.85;font-size:15px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.pt{display:none}}
+</style></head><body><div id="deco" aria-hidden="true"></div>
+<div id="abre"><div class="mono">A P</div><div id="env"><div class="fundo"></div><div class="cartao">Asafe &amp; Prometida</div><div class="bolso"></div><div class="aba"></div><div class="selo">A P</div></div><p id="ola" hidden></p><button class="b" id="bAbrir">Abrir convite</button></div>
+<div id="conv" hidden><section class="pg"><small class="mono">A P</small><h1>Asafe &amp; Prometida</h1><p>Seja bem vindo a nossa historia</p></section><section class="pg"><h2>Data e horário</h2><h1>27/07/2027</h1><p>às 18:00</p><div id="cont" aria-live="off"></div><a class="b" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&#38;text=Casamento%20de%20Asafe%20e%20Prometida&#38;dates=20270727T180000/20270727T220000&#38;location=Sitio%20Ancanjos%2C%20Rua%201">Salvar no Google Agenda</a><a class="b" download="casamento.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FStudio%20Convites%2F%2FPT%0D%0ABEGIN%3AVEVENT%0D%0AUID%3A20270727T180000%40studio-convites%0D%0ADTSTAMP%3A20270727T180000Z%0D%0ADTSTART%3A20270727T180000%0D%0ADTEND%3A20270727T220000%0D%0ASUMMARY%3ACasamento%20de%20Asafe%20e%20Prometida%0D%0ALOCATION%3ASitio%20Ancanjos%5C%2C%20Rua%201%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR">Salvar no calendário do celular</a></section><section class="pg"><h2>Cerimônia</h2><h3>Sitio Ancanjos</h3><p>Rua 1</p><a class="b" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&#38;query=Sitio%20Ancanjos%20Rua%201%20">Abrir no Google Maps</a><a class="b" target="_blank" rel="noopener" href="https://waze.com/ul?navigate=yes&#38;q=Sitio%20Ancanjos%20Rua%201">Ir com o Waze</a></section><section class="pg"><h2>Manual do convidado</h2><p>✦ Chegue com 30 minutos de antecedência</p><p>✦ Confirme sua presença até a data indicada</p><p>✦ Reserve o branco para a noiva</p></section><section class="pg"><h2>Confirme sua presença</h2><form id="rsvp"><input name="n" placeholder="Seu nome" aria-label="Seu nome" required><select name="p" aria-label="Presença"><option>Estarei presente</option><option>Não poderei ir</option></select><label>Acompanhantes<input name="a" type="number" min="0" max="1" value="0"></label><textarea name="m" placeholder="Mensagem (opcional)" aria-label="Mensagem"></textarea><button class="b">Enviar pelo WhatsApp</button><p id="st" role="status"></p></form></section><section class="pg"><h2>Informações</h2><h3>Presente via Pix</h3><input id="chave" readonly aria-label="Chave Pix" value="85991693561"><button class="b" id="copiar">Copiar chave Pix</button><p id="cp" role="status"></p></section><section class="pg"><h2>Esperamos por você</h2><h1>Asafe &amp; Prometida</h1></section><div class="nav"><button class="b" id="va">Anterior</button><button class="b" id="vp">Próxima</button></div></div>
+
+<script>
+const C={"z":"85991693561","q":"2027-07-27T18:00","vol":0.6,"ini":-1,"deco":"Partículas douradas","folha":true,"livro":false},$=i=>document.getElementById(i),pg=document.querySelectorAll(".pg");let i=0,x0;
+function fixa(n){i=n;pg.forEach((p,k)=>{p.classList.remove("vira","sob");p.classList.toggle("on",k==i);p.style.clipPath=""});$("va").disabled=!i;$("vp").disabled=i==pg.length-1;const d=$("dobra");if(d)d.innerHTML="";scrollTo(0,0);parent.postMessage({pagina:i},"*")}
+let V=null;
+function corta(P,f,s){const o=[];P.forEach((a,k)=>{const b=P[(k+1)%P.length],x=f(a)*s,y=f(b)*s;if(x>=0)o.push(a);if(x*y<0){const u=x/(x-y);o.push([a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u])}});return o}
+function dobra(t){V.t=t;const el=V.topo,W=el.clientWidth,H=el.clientHeight,d=$("dobra");if(t<.002){el.style.clipPath="";d.innerHTML="";return}
+const q=[W-2*W*t,H-Math.sin(Math.PI*t)*H*.22],nx=W-q[0],ny=H-q[1],mx=(W+q[0])/2,my=(H+q[1])/2,L=nx*nx+ny*ny,f=p=>(p[0]-mx)*nx+(p[1]-my)*ny,R=[[0,0],[W,0],[W,H],[0,H]];
+const fica=corta(R,f,-1),verso=corta(R,f,1).map(p=>{const k=2*f(p)/L;return[p[0]-k*nx,p[1]-k*ny]}),l=Math.sqrt(L),c=Math.min(W*.6,l/2);
+el.style.clipPath=fica.length>2?"polygon("+fica.map(p=>p[0]+"px "+p[1]+"px").join(",")+")":"polygon(0 0,0 0,0 0)";
+d.innerHTML='<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="'+mx+'" y1="'+my+'" x2="'+(mx-nx/l*c)+'" y2="'+(my-ny/l*c)+'"><stop offset="0" stop-color="#b9b4ac"/><stop offset=".22" stop-color="#fff"/><stop offset=".6" stop-color="#f1eee9"/><stop offset="1" stop-color="#d9d4cc"/></linearGradient><polygon fill="url(#g)" points="'+verso.join(" ")+'"/>'}
+function pega(n){const v=n>i;V={de:i,para:n,v,topo:pg[v?i:n],t:v?0:1};pg.forEach(p=>p.classList.remove("on"));V.topo.classList.add("vira");pg[v?n:i].classList.add("sob");dobra(V.t)}
+function solta(ok){const de=V.t,ate=ok==V.v?1:0,fim=ok?V.para:V.de,t0=performance.now(),dur=200+700*Math.abs(ate-de);V.solto=1;(function passo(a){const k=Math.max(0,Math.min(1,(a-t0)/dur));dobra(de+(ate-de)*(k<.5?2*k*k:1-2*(1-k)*(1-k)));if(k<1)requestAnimationFrame(passo);else{V=null;fixa(fim)}})(t0)}
+function ir(n){n=Math.max(0,Math.min(pg.length-1,n));if(V)return;if(!C.folha||n==i||!pg[i].classList.contains("on")||matchMedia("(prefers-reduced-motion:reduce)").matches)return fixa(n);pega(n);solta(true)}
+if(C.folha){const c=$("conv");c.insertAdjacentHTML("beforeend",'<svg id="dobra" aria-hidden="true"></svg>');let a=null;
+c.addEventListener("pointerdown",e=>{if(!V&&!e.target.closest("a,button,input,select,textarea,summary,label"))a=[e.clientX,e.clientY]});
+addEventListener("pointermove",e=>{if(!a)return;const x=e.clientX-a[0],y=e.clientY-a[1];if(!V){if(Math.abs(x)<10||Math.abs(x)<Math.abs(y))return;const n=i+(x<0?1:-1);if(!pg[n])return;pega(n)}if(V.solto)return;const k=Math.max(0,Math.min(1,Math.abs(x)/c.clientWidth));dobra(V.v?(x<0?k:0):(x>0?1-k:1))});
+const fim=()=>{if(a&&V&&!V.solto)solta((V.v?V.t:1-V.t)>.18);a=null};addEventListener("pointerup",fim);addEventListener("pointercancel",fim)}
+if(C.livro){const f=document.querySelectorAll(".gal img");if(f.length)pg.forEach((p,k)=>p.style.backgroundImage="linear-gradient(#fbf8f1cc,#fbf8f1cc),url("+f[k%f.length].src+")")}
+function mostrar(n){$("abre").hidden=true;$("conv").hidden=false;ir(n)}
+function abrir(){if($("env").className)return;$("env").className="open";const a=$("au");if(a){a.volume=C.vol;a.play().catch(()=>{$("som").textContent="♫ Tocar música"})}
+const r=matchMedia("(prefers-reduced-motion:reduce)").matches;setTimeout(()=>$("abre").className="sai",r?0:2300);setTimeout(()=>mostrar(0),r?100:3000)}
+$("bAbrir").onclick=$("env").onclick=abrir;$("va").onclick=()=>ir(i-1);$("vp").onclick=()=>ir(i+1);
+if($("som"))$("som").onclick=()=>{const a=$("au");a.paused?a.play().catch(()=>{}):a.pause()};
+if($("au")){$("au").onplaying=()=>{$("som").textContent="♫"};addEventListener("visibilitychange",()=>{if(document.hidden)$("au").pause()})}
+addEventListener("touchstart",e=>x0=e.target.closest("input,textarea,select")?null:e.touches[0].clientX);
+addEventListener("touchend",e=>{if(C.folha||$("zoom"))return;const dx=e.changedTouches[0].clientX-x0;if(x0!=null&&!$("conv").hidden&&Math.abs(dx)>60)ir(i+(dx<0?1:-1))});
+if(C.deco!="Nenhum")for(let k=0;k<18;k++){const s=document.createElement("span");s.className="pt";s.textContent=C.deco=="Flores"?"❀":C.deco=="Folhas"?"❧":"•";s.style.cssText="left:"+Math.random()*100+"%;animation-duration:"+(9+Math.random()*10)+"s;animation-delay:-"+Math.random()*15+"s";$("deco").append(s)}
+addEventListener("pointermove",e=>$("deco").style.transform="translateX("+(e.clientX/innerWidth-.5)*14+"px)");
+function cont(){const el=$("cont");if(!el)return;const s=Math.max(0,(new Date(C.q)-Date.now())/1000|0);el.textContent=s?(s/86400|0)+" dias, "+(s/3600%24|0)+" h, "+(s/60%60|0)+" min e "+s%60+" s":"Chegou o grande dia!"}
+cont();setInterval(cont,1000);
+if($("rsvp"))$("rsvp").onsubmit=e=>{e.preventDefault();if(!C.z){$("st").textContent="Os noivos ainda não cadastraram o WhatsApp.";return}const f=new FormData(e.target);open("https://wa.me/"+C.z+"?text="+encodeURIComponent("Olá! Sou "+f.get("n")+". "+f.get("p")+". Acompanhantes: "+f.get("a")+". "+f.get("m")),"_blank")};
+const para=(new URLSearchParams(location.search).get("para")||"").trim().slice(0,80);
+if(para){$("ola").textContent=para+", esperamos você!";$("ola").hidden=false;const n=document.querySelector("#rsvp [name=n]");if(n)n.value=para}
+if($("copiar"))$("copiar").onclick=async()=>{const c=$("chave");try{await navigator.clipboard.writeText(c.value);$("cp").textContent="Chave copiada!"}catch(e){c.select();$("cp").textContent=document.execCommand("copy")?"Chave copiada!":"Selecione a chave e copie."}};
+let toque;addEventListener("pointerdown",e=>toque=[e.clientX,e.clientY],true);
+document.addEventListener("click",e=>{const z=$("zoom");if(z){z.remove();return}if(!e.target.matches(".gal img")||(toque&&Math.hypot(e.clientX-toque[0],e.clientY-toque[1])>10))return;const d=document.createElement("div"),im=new Image;d.id="zoom";im.src=e.target.src;im.alt="Foto ampliada";d.append(im);document.body.append(d)});
+addEventListener("keydown",e=>{if(e.key=="Escape"&&$("zoom"))$("zoom").remove()});
+if(C.ini>=0)mostrar(C.ini);
+</script></body></html>
